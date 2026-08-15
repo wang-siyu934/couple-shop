@@ -5,8 +5,8 @@ export const STORAGE_KEY = "couple-shop-data";
 
 // 默认情侣资料
 export const DEFAULT_PROFILE = {
-  me: { nickname: "小可", avatar: "🐰" },
-  partner: { nickname: "阿喵", avatar: "🐱" },
+  me: { nickname: "TT", avatar: "🐰" },
+  partner: { nickname: "WSY", avatar: "🦊" },
   storeName: "我们的小铺",
 };
 
