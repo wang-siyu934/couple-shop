@@ -24,9 +24,9 @@ body {
   margin: 0;
   background-color: #fff8f3;
   background-image:
-    radial-gradient(circle at 12% 18%, rgba(255, 182, 193, 0.28), transparent 42%),
-    radial-gradient(circle at 88% 22%, rgba(201, 167, 224, 0.22), transparent 46%),
-    radial-gradient(circle at 50% 92%, rgba(168, 213, 186, 0.2), transparent 50%);
+    radial-gradient(circle at 12% 18%, rgba(255, 182, 193, 0.18), transparent 46%),
+    radial-gradient(circle at 88% 22%, rgba(201, 167, 224, 0.14), transparent 52%),
+    radial-gradient(circle at 50% 92%, rgba(168, 213, 186, 0.14), transparent 56%);
   background-attachment: fixed;
 }
 
@@ -117,7 +117,7 @@ body::before {
 
   /* 卡片 */
   .card-cute {
-    @apply relative rounded-bubble bg-paper/90 backdrop-blur-sm shadow-card transition-all duration-300;
+    @apply relative rounded-bubble bg-paper/95 shadow-card transition-all duration-300;
   }
 }
 

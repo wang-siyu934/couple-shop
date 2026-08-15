@@ -53,7 +53,7 @@ export default function NavRail() {
     <>
       <header className="sticky top-0 z-40 w-full">
         <div className="mx-auto mt-3 w-[min(96%,1200px)]">
-          <nav className="flex items-center justify-between gap-3 rounded-pill border-2 border-white/70 bg-white/70 px-3 py-2 shadow-soft backdrop-blur-md">
+          <nav className="flex items-center justify-between gap-3 rounded-pill border-2 border-white/80 bg-white/85 px-3 py-2 shadow-soft backdrop-blur-sm">
             {/* Logo */}
             <NavLink to="/" className="group flex items-center gap-2 pl-2">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-coral to-sakura-400 text-white shadow-pop transition-transform group-hover:rotate-12">

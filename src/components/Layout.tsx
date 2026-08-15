@@ -25,7 +25,7 @@ export default function Layout({ children }: LayoutProps) {
         </main>
         <footer className="relative z-10 px-4 pb-8 pt-4">
           <div className="mx-auto w-[min(96%,1200px)]">
-            <div className="flex flex-col items-center gap-2 rounded-bubble border-2 border-dashed border-sakura-200 bg-paper/70 px-5 py-4 text-center backdrop-blur-sm">
+            <div className="flex flex-col items-center gap-2 rounded-bubble border-2 border-dashed border-sakura-200 bg-paper/85 px-5 py-4 text-center backdrop-blur-sm">
               <div className="flex items-center gap-2 font-cute text-lg text-ink">
                 <span className="text-2xl">{profile.me.avatar}</span>
                 <Heart className="h-4 w-4 fill-coral text-coral animate-heartbeat" />
